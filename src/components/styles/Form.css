@@ -1,0 +1,187 @@
+.async-form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.info-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    align-items: start;
+    font-size: 12px;
+}
+
+.info-section img {
+    width: 30px;
+    height: 30px;
+    margin: 15px 0;
+}
+
+.buttons-section {
+    margin: 25px 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.buttons-section p {
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.buttons-section .buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.buttons-section button {
+    flex: 1;
+    height: 50px;
+    border-radius: 15px;
+    font-size: 20px;
+    box-sizing: border-box;
+    margin: 0;
+}
+
+.shop {
+    background: #582ff2;
+    border: 1px solid #582ff2;
+}
+
+.shop:hover {
+    background: #502bda;
+    cursor: pointer;
+}
+
+.paypal {
+    background: #fdc239;
+    border: 1px solid #fdc239;
+    color: #253065;
+    font-weight: bold;
+}
+
+.paypal:hover {
+    background: #d3a22f;
+    cursor: pointer;
+}
+
+.gpay {
+    background: #000000;
+    border: 1px solid #000000;
+}
+
+.gpay:hover {
+    background: #373737;
+    cursor: pointer;
+}
+
+.separation-section {
+    display: flex;
+    justify-content: space-between;
+}
+
+.separation-section .separator {
+    height: 0;
+    width: 250px;
+    font-weight: lighter;
+    border: none;
+    border-top: 1px solid #e0e0e0;
+    margin: 10px 0;
+}
+
+.checkbox {
+    display: flex;
+    justify-content: left;
+}
+
+.contact-section {
+    margin: 50px 0;
+}
+
+.contact {
+    display: flex;
+    justify-content: space-between;
+}
+
+.contact a {
+    color: grey;
+    font-size: 14px;
+}
+
+.shipping-section {
+    text-align: left;
+}
+
+.form-group input,
+.duo-input input,
+select {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #d1d1d1;
+    border-radius: 15px;
+    background: transparent;
+    color: #5c5c5c;
+    margin: 5px 0;
+    box-sizing: border-box;
+}
+
+.duo-input {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    width: 100%;
+}
+
+.duo-input input {
+    flex: 1;
+    width: auto;
+}
+
+.returnOrContinue-section {
+    display: flex;
+    justify-content: space-between;
+    margin: 30px 0;
+}
+
+.returnOrContinue-section button {
+    width: 180px;
+    padding: 20px;
+    border-radius: 10px;
+    background: #2e2e2e;
+    border: 1px solid #2e2e2e;
+}
+
+.returnOrContinue-section button:hover {
+    background: black;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.return {
+    color: grey;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.refund-section {
+    text-align: left;
+    margin: 40px 0;
+}
+
+.refund-section a {
+    color: grey;
+    font-size: 13px;
+}
+
+.refund-section .separator {
+    height: 0;
+    width: 100%;
+    font-weight: lighter;
+    border: none;
+    border-top: 1px solid #e0e0e0;
+    margin: 20px 0;
+}
